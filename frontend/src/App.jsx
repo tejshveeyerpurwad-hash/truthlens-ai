@@ -3,7 +3,7 @@ import axios from 'axios';
 import { Search, ShieldAlert, ShieldCheck, ShieldQuestion, Clock, AlertCircle, Zap } from 'lucide-react';
 import './index.css';
 
-const API_URL = 'http://localhost:8000/analyze';
+const API_URL = 'http://127.0.0.1:8000/analyze';
 
 function App() {
   const [statement, setStatement] = useState('');
